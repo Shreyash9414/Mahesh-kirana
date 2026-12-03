@@ -1,0 +1,11 @@
+{
+  "name": "Mahesh Kirana and General Store",
+  "short_name": "Mahesh Kirana",
+  "description": "Fresh groceries, dairy, snacks, beverages and daily essentials delivered within 3 km.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "orientation": "portrait"
+}
+
